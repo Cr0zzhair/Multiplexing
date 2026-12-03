@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MUX-PORT — Multiplexing Airport</title>
+  <meta name="description" content="Game edukasi interaktif untuk belajar enam teknik multiplexing lewat simulasi bandara.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" type="button" data-home aria-label="Kembali ke dashboard">
+      <span class="brand-logo" aria-hidden="true">✈</span>
+      <span>MUX-PORT<small>Multiplexing Airport</small></span>
+    </button>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <main class="wrap" id="app" tabindex="-1"></main>
+
+  <noscript><p class="wrap">Aktifkan JavaScript untuk memainkan MUX-PORT.</p></noscript>
+
+  <!-- Urutan penting: utilitas & skor → simulasi → data misi → alur utama -->
+  <script src="js/scoring.js"></script>
+  <script src="js/simulation.js"></script>
+  <script src="js/missions.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
